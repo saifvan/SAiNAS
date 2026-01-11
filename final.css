@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    font-family: 'Gabarito', sans-serif;
+    color: aliceblue;
+}
+
+body{
+    background-color: black;
+}
+
+header{
+    background-image: url(pexels-andrew-neel-3178786.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding-bottom: 215px;
+}
+aside{
+    float: right;
+    font-size: 15px ;
+    border: 5px rgb(31, 34, 32) solid;
+    padding: 10px;
+    position: relative;
+    top: 300px;
+}
+
+h1{
+    position: relative;
+    top: 50px;
+}
+.col-md-11{
+    position: relative;
+    left: 50px;
+}
+h1,#p,form{
+    text-align: center;
+}
+
+h1{
+    padding-top: 200px;
+    font-weight: 700;
+}
+
+form{
+    padding-top: 50px;
+}
+
+
+#h2{
+    font-weight: 600;
+    text-align: center;
+}
+
+nav{
+    margin-bottom: 0;
+    border: 2px black solid;
+}
+#nav ul{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    background-color: rgb(31, 34, 32);
+    padding-bottom: 10px;
+}
+#nav ul li{
+    font-size: 15px;
+    list-style: none;
+    padding-top: 10px;
+}
+#nav ul li a:hover{
+    color:  rgb(206, 46, 70)         ;
+}
+#nav ul li a{
+    position:sticky;
+}
+
+.btn{
+    background-color: rgb(206, 46, 70);
+}
+
+a{
+    text-decoration: none;
+    color:aliceblue;
+}
+
+section{
+    background-color: black;
+    padding-left: 50px;
+    padding-bottom: 37px;
+}
+
+#hr{
+    border: none;
+    height: 10px;
+    border-radius: 10px;
+    background-color: rgb(206, 46, 70);
+    width: 5%;
+}
+table{
+    width: 50%;
+}
+
+#section{
+    padding-top: 100px;
+}
+h2{
+    padding-top: 100px;
+}
+td{
+    color: rgb(126, 126, 126);
+}
+p{
+    text-align: center;
+    color: rgb(126, 126, 126);
+    padding-top: 10px;
+}
+
+#contact{
+    text-align: center ;
+}
+
+#hrcon{
+    border: none;
+    margin-left: 670px;
+    height: 10px;
+    border-radius: 10px;
+    background-color: rgb(231, 62, 87);
+    width: 5%;
+}
+
+#hr2{
+    border: none;
+    height: 2px;
+    background-color: aliceblue;
+}
+.form-control{
+    width: 300px;
+    background-color: rgb(253, 253, 253) ;
+}
+#form{
+    padding-left: 560px;
+    padding-bottom: 100px;
+}
+#btn{
+    margin-top: 20px;
+    margin-right: 560px;
+}
+
+#icons{
+    display: flex;
+    justify-content: space-around;
+    width: 30%;
+    font-size: 25px;
+    margin-left: 495px;
+}
+
+footer{
+    background-color: rgb(61, 62, 62);
+     padding-top: 50px;
+}
+
+#footer{
+    text-align: center;
+}
